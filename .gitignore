@@ -1,15 +1,17 @@
-
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.venv/
 
-# Local machine environment & analysis workspace
-AGENTS.md
-tool.md
+# Local analysis workspace & runtime artifacts
 分析/
+*.tmp
+*.log
 
-# OS & temporary files
+# OS & editor files
 .DS_Store
 Thumbs.db
 Desktop.ini
-*.tmp
+.vscode/
+.idea/
